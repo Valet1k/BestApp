@@ -1,0 +1,43 @@
+﻿<Page
+    x:Class="BestWPF.Pages.LoginPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:BestWPF.Pages"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="LoginPage"
+    d:DesignHeight="650"
+    d:DesignWidth="1000"
+    FontSize="32"
+    mc:Ignorable="d">
+
+    <Grid Background="White">
+
+
+
+        <StackPanel
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Orientation="Vertical">
+
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Width="150" Text="Логин:" />
+                <TextBox Name="Txb_login" Width="300" KeyDown="Txb_login_KeyDown" />
+            </StackPanel>
+
+            <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+                <TextBlock Width="150" Text="Пароль:" />
+                <PasswordBox Name="Psb_password" Width="300" />
+            </StackPanel>
+
+            <Button
+                Name="Btn_login"
+                Margin="0,10,0,0"
+                Content="Войти"
+                Click="Btn_login_Click"/>
+
+
+        </StackPanel>
+
+    </Grid>
+</Page>

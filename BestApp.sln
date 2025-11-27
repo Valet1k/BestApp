@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BestApp", "BestApp\BestApp.csproj", "{B04098EB-9EBF-4CF3-A85F-C9D707536479}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BestWPF", "BestWPF\BestWPF.csproj", "{FA38FEA1-7EED-4791-BD65-43EEC00EE09C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B04098EB-9EBF-4CF3-A85F-C9D707536479}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B04098EB-9EBF-4CF3-A85F-C9D707536479}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B04098EB-9EBF-4CF3-A85F-C9D707536479}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B04098EB-9EBF-4CF3-A85F-C9D707536479}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA38FEA1-7EED-4791-BD65-43EEC00EE09C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA38FEA1-7EED-4791-BD65-43EEC00EE09C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA38FEA1-7EED-4791-BD65-43EEC00EE09C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA38FEA1-7EED-4791-BD65-43EEC00EE09C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E5F1465-7AC5-4991-BF54-467601BAADA8}
+	EndGlobalSection
+EndGlobal

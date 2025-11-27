@@ -1,0 +1,6 @@
+@BestApp_HostAddress = http://localhost:5279
+
+GET {{BestApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
