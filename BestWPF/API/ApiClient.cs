@@ -66,7 +66,11 @@ namespace BestWPF.API
                 return default;
             }
 
-            response.EnsureSuccessStatusCode();
+            if (!response.IsSuccessStatusCode)
+            {
+                // Можно логировать ошибку или обработать ее специфично
+                return default; // или кинуть свою ошибку, или вернуть null
+            }
 
             var responseContent = await response.Content.ReadAsStringAsync();
 

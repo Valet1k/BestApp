@@ -54,7 +54,7 @@ namespace BestWPF.Pages.Client
                     TechId = newTech.TechId,
                     ProblemDescryption = Txb_Problem.Text,
                     RequestStatusId = 3,
-                    MasterId = 2,
+                    MasterId = 12,
                     ClientId = _client_user.UserId,
                 };
 

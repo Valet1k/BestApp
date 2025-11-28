@@ -10,48 +10,64 @@
     d:DesignWidth="800"
     mc:Ignorable="d">
 
-    <Grid Background="Lavender">
-        <Grid.RowDefinitions>
-            <RowDefinition Height="*" />
-            <RowDefinition Height="8*" />
-        </Grid.RowDefinitions>
+    <Grid>
 
-        <TextBlock
-            Name="Txb_ClientName"
-            Grid.Row="0"
-            Width="250"
-            VerticalAlignment="Center"
-            FontSize="20" />
-        <Button
-            Name="Btn_NewRequest"
-            Grid.Row="0"
-            Width="150"
-            Margin="5"
-            HorizontalAlignment="Right"
-            Click="Btn_NewRequest_Click"
-            Content="Новая заявка" />
+        <Grid>
 
-        <Button
-            Name="Btn_back"
-            Grid.Row="0"
-            Width="150"
-            Margin="5"
-            HorizontalAlignment="Left"
-            Click="Btn_back_Click"
-            Content="Назад" />
+            <Grid Style="{StaticResource BlurredBackgroundGridStyle}">
+                <Rectangle Style="{StaticResource OverlayRectangleStyle}" />
+            </Grid>
+        </Grid>
 
-        <DataGrid
-            x:Name="Dg_Requests"
-            Grid.Row="1"
-            AutoGenerateColumns="False"
-            IsReadOnly="True">
-            <DataGrid.Columns>
-                <DataGridTextColumn Binding="{Binding StartDate}" Header="Дата заявки" />
-                <DataGridTextColumn Binding="{Binding Tech.ClimateTechModel}" Header="Предмет починки" />
-                <DataGridTextColumn Binding="{Binding ProblemDescryption}" Header="Что сломалось" />
-                <DataGridTextColumn Binding="{Binding CompletionDate}" Header="Дата закрытия заявки" />
-                <DataGridTextColumn Binding="{Binding RequestStatus.RequestStatus1}" Header="Статус заказа" />
-            </DataGrid.Columns>
-        </DataGrid>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="8*" />
+            </Grid.RowDefinitions>
+
+            <TextBlock
+                Name="Txb_ClientName"
+                Grid.Row="0"
+                Width="250"
+                VerticalAlignment="Center"
+                FontSize="20" />
+            <Button
+                Name="Btn_NewRequest"
+                Grid.Row="0"
+                Width="150"
+                Margin="5"
+                HorizontalAlignment="Right"
+                Click="Btn_NewRequest_Click"
+                Content="Новая заявка"
+                FontSize="13"
+                 Style="{StaticResource LoginButtonStyle}"/>
+
+            <Button
+                Name="Btn_back"
+                Grid.Row="0"
+                Width="150"
+                Margin="5"
+                HorizontalAlignment="Left"
+                Click="Btn_back_Click"
+                Content="Назад"
+                FontSize="13"
+                Style="{StaticResource LoginButtonStyle}"/>
+
+            <DataGrid
+                x:Name="Dg_Requests"
+                Grid.Row="1"
+                AutoGenerateColumns="False"
+                Background="Transparent"
+                IsReadOnly="True">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Binding="{Binding StartDate}" Header="Дата заявки" />
+                    <DataGridTextColumn Binding="{Binding Tech.ClimateTechModel}" Header="Предмет починки" />
+                    <DataGridTextColumn Binding="{Binding ProblemDescryption}" Header="Что сломалось" />
+                    <DataGridTextColumn Binding="{Binding CompletionDate}" Header="Дата закрытия заявки" />
+                    <DataGridTextColumn Binding="{Binding RequestStatus.RequestStatus1}" Header="Статус заказа" />
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
     </Grid>
 </Page>

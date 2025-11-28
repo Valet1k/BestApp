@@ -34,7 +34,7 @@ namespace BestWPF.Pages.Manager
 
         private void Btn_back_Click(object sender, RoutedEventArgs e)
         {
-
+            FrameApp.FrameApp.frmObj.Navigate(new Pages.Manager.ManagerViewPage(_manager_user));
         }
 
         private async void LoadRequestData()
@@ -48,7 +48,7 @@ namespace BestWPF.Pages.Manager
             }
 
             List<User> users = await ApiClient.GetTAsync<List<User>>("User");
-            List<User> masters = users.Where(u => u.UserTypeId == 2).ToList();
+            List<User> masters = users.Where(u => u.UserTypeId == 2 && u.UserId !=12).ToList();
 
             Cmb_Master.SelectedValuePath = "UserId";
             Cmb_Master.DisplayMemberPath = "Surname";

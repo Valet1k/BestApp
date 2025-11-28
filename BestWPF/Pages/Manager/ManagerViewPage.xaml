@@ -11,67 +11,92 @@
     mc:Ignorable="d">
 
     <Grid Background="White">
-        <Grid.RowDefinitions>
-            <RowDefinition Height="*" />
-            <RowDefinition Height="8*" />
-        </Grid.RowDefinitions>
 
-        <Button
-            Name="Btn_back"
-            Width="100"
-            Margin="5"
-            HorizontalAlignment="Right"
-            Click="Btn_back_Click"
-            Content="Назад" />
+        <Grid>
 
-        <DataGrid
-            x:Name="Dg_ViewManader"
-            Grid.Row="1"
-            AutoGenerateColumns="False"
-            IsReadOnly="True">
+            <Grid Style="{StaticResource BlurredBackgroundGridStyle}">
+                <Rectangle Style="{StaticResource OverlayRectangleStyle}" />
+            </Grid>
+        </Grid>
 
-            <DataGrid.Columns>
-                <DataGridTextColumn
-                    Width="*"
-                    Binding="{Binding StartDate}"
-                    Header="Дата заявки" />
-                <DataGridTextColumn
-                    Width="*"
-                    Binding="{Binding Tech.ClimateTechModel}"
-                    Header="Предмет починки" />
-                <DataGridTextColumn
-                    Width="*"
-                    Binding="{Binding ProblemDescryption}"
-                    Header="Что сломалось" />
-                <DataGridTextColumn
-                    Width="*"
-                    Binding="{Binding CompletionDate}"
-                    Header="Дата закрытия заявки" />
-                <DataGridTextColumn
-                    Width="*"
-                    Binding="{Binding RequestStatus.RequestStatus1}"
-                    Header="Статус заказа" />
-                <DataGridTextColumn
-                    Width="*"
-                    Binding="{Binding Master.Surname}"
-                    Header="Мастер" />
-                <DataGridTextColumn
-                    Width="*"
-                    Binding="{Binding Client.Phone}"
-                    Header="Клиент" />
-                <DataGridTemplateColumn Width="*" Header="Действие">
-                    <DataGridTemplateColumn.CellTemplate>
-                        <DataTemplate>
-                            <Button
-                                Name="Btn_Dg_edit"
-                                Margin="2"
-                                Click="Btn_Dg_edit_Click"
-                                Content="Подробнее" />
-                        </DataTemplate>
-                    </DataGridTemplateColumn.CellTemplate>
-                </DataGridTemplateColumn>
-            </DataGrid.Columns>
 
-        </DataGrid>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="8*" />
+            </Grid.RowDefinitions>
+
+
+            <Button
+                Name="Btn_back"
+                Width="100"
+                Margin="5"
+                HorizontalAlignment="Right"
+                Click="Btn_back_Click"
+                Style="{StaticResource LoginButtonStyle}"
+                Content="Назад"
+                FontSize="12"/>
+
+            <CheckBox
+                Name="Chb_only_new_requests"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Center"
+                Checked="Chb_only_new_requests_Checked"
+                Content="Только новые заявки"
+                Unchecked="Chb_only_new_requests_Unchecked" />
+
+            <DataGrid
+                x:Name="Dg_ViewManader"
+                Grid.Row="1"
+                AutoGenerateColumns="False"
+                Background="Transparent"
+                IsReadOnly="True">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn
+                        Width="*"
+                        Binding="{Binding StartDate}"
+                        Header="Дата заявки" />
+                    <DataGridTextColumn
+                        Width="*"
+                        Binding="{Binding Tech.ClimateTechModel}"
+                        Header="Предмет починки" />
+                    <DataGridTextColumn
+                        Width="*"
+                        Binding="{Binding ProblemDescryption}"
+                        Header="Что сломалось" />
+                    <DataGridTextColumn
+                        Width="*"
+                        Binding="{Binding CompletionDate}"
+                        Header="Дата закрытия заявки" />
+                    <DataGridTextColumn
+                        Width="*"
+                        Binding="{Binding RequestStatus.RequestStatus1}"
+                        Header="Статус заказа" />
+                    <DataGridTextColumn
+                        Width="*"
+                        Binding="{Binding Master.Surname}"
+                        Header="Мастер" />
+                    <DataGridTextColumn
+                        Width="*"
+                        Binding="{Binding Client.Phone}"
+                        Header="Клиент" />
+                    <DataGridTemplateColumn Width="*" Header="Действие">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Button
+                                    Name="Btn_Dg_edit"
+                                    Margin="2"
+                                    Click="Btn_Dg_edit_Click"
+                                    Content="Подробнее" />
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+
+            </DataGrid>
+        </Grid>
+
+
     </Grid>
 </Page>

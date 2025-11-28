@@ -36,6 +36,13 @@ namespace BestWPF.Pages.Manager
             Dg_ViewManader.ItemsSource = await ApiClient.GetTAsync<List<Request>>("Request");
         }
 
+        private async void LoadDataGrid_OnlyNewRequest()
+        {
+            List<Request> list_requests = await ApiClient.GetTAsync<List<Request>>("Request");
+            List<Request> filteredRequests = list_requests.Where(r => r.RequestStatusId == 3).ToList();
+            Dg_ViewManader.ItemsSource = filteredRequests;
+        }
+
         private async void Btn_Dg_edit_Click(object sender, RoutedEventArgs e)
         {
             Button button = (Button)sender;
@@ -48,7 +55,23 @@ namespace BestWPF.Pages.Manager
 
         private void Btn_back_Click(object sender, RoutedEventArgs e)
         {
-            FrameApp.FrameApp.frmObj.GoBack();
+            FrameApp.FrameApp.frmObj.Navigate(new Pages.LoginPage());
+        }
+
+        private void Chb_only_new_requests_Checked(object sender, RoutedEventArgs e)
+        {
+          
+                Btn_back.IsEnabled = false;
+                LoadDataGrid_OnlyNewRequest();
+                Btn_back.IsEnabled = true;
+            
+        }
+
+        private void Chb_only_new_requests_Unchecked(object sender, RoutedEventArgs e)
+        {
+            Btn_back.IsEnabled = false;
+            LoadDataGrid();
+            Btn_back.IsEnabled = true;
         }
     }
 }

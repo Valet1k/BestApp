@@ -46,7 +46,7 @@ namespace BestWPF.Pages.Client
 
         private void Btn_back_Click(object sender, RoutedEventArgs e)
         {
-            FrameApp.FrameApp.frmObj.GoBack();
+            FrameApp.FrameApp.frmObj.Navigate(new Pages.LoginPage());
         }
     }
 }

@@ -11,9 +11,12 @@
     FontSize="32"
     mc:Ignorable="d">
 
-    <Grid Background="White">
+    <Grid>
 
+        <Grid Style="{StaticResource BlurredBackgroundGridStyle}">
+            <Rectangle Style="{StaticResource OverlayRectangleStyle}" />
 
+        </Grid>
 
         <StackPanel
             HorizontalAlignment="Center"
@@ -21,23 +24,26 @@
             Orientation="Vertical">
 
             <StackPanel Orientation="Horizontal">
-                <TextBlock Width="150" Text="Логин:" />
-                <TextBox Name="Txb_login" Width="300" KeyDown="Txb_login_KeyDown" />
+                <TextBlock Style="{StaticResource LabelTextBlockStyle}" Text="Логин:" />
+                <TextBox
+                    Name="Txb_login"
+                    KeyDown="Txb_login_KeyDown"
+                    Style="{StaticResource InputBoxStyle}" />
             </StackPanel>
-
             <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
-                <TextBlock Width="150" Text="Пароль:" />
-                <PasswordBox Name="Psb_password" Width="300" />
+                <TextBlock Style="{StaticResource LabelTextBlockStyle}" Text="Пароль:" />
+                <PasswordBox Name="Psb_password" Style="{StaticResource InputBoxStyle}" />
             </StackPanel>
-
             <Button
                 Name="Btn_login"
-                Margin="0,10,0,0"
+                Click="Btn_login_Click"
                 Content="Войти"
-                Click="Btn_login_Click"/>
-
-
+                Style="{StaticResource LoginButtonStyle}" />
         </StackPanel>
 
+
     </Grid>
+
+
+
 </Page>

@@ -12,102 +12,118 @@
     mc:Ignorable="d">
 
     <Grid Background="White">
-        <Grid.RowDefinitions>
-            <RowDefinition Height="*" />
-            <RowDefinition Height="8*" />
-        </Grid.RowDefinitions>
 
-        <TextBlock
-            Grid.Row="0"
-            Width="250"
-            HorizontalAlignment="Center"
-            VerticalAlignment="Center"
-            FontSize="20"
-            Text="Оформить заявку"
-            TextAlignment="Center" />
+        <Grid>
 
-        <Button
-            Name="Btn_back"
-            Width="100"
-            Margin="5"
-            HorizontalAlignment="Right"
-            Click="Btn_back_Click"
-            Content="Назад" />
-
-        <StackPanel
-            Grid.Row="1"
-            HorizontalAlignment="Center"
-            VerticalAlignment="Center"
-            Orientation="Vertical">
-
-            <StackPanel Orientation="Horizontal">
-                <TextBlock
-                    Width="250"
-                    FontSize="20"
-                    Text="Шмотка" />
-                <TextBox
-                    Name="Txb_Tech"
-                    Width="250"
-                    IsReadOnly="True" />
-            </StackPanel>
-
-
-
-            <StackPanel Margin="0,5,0,0" Orientation="Horizontal">
-                <TextBlock
-                    Width="250"
-                    FontSize="20"
-                    Text="проблемс" />
-                <TextBox
-                    Name="Txb_Problem"
-                    Width="250"
-                    Height="100"
-                    IsReadOnly="True"
-                    TextWrapping="Wrap" />
-            </StackPanel>
-
-            <StackPanel Margin="0,5,0,0" Orientation="Horizontal">
-                <TextBlock
-                    Width="250"
-                    FontSize="20"
-                    Text="Клиент" />
-                <TextBox
-                    Name="Txb_Client"
-                    Width="250"
-                    IsReadOnly="True" />
-            </StackPanel>
-
-            <Grid
-                Height="1"
-                Margin="0,5,0,5"
-                HorizontalAlignment="Center">
-                <Line
-                    Stroke="Black"
-                    StrokeThickness="20"
-                    X1="0"
-                    X2="500"
-                    Y1="10"
-                    Y2="10" />
+            <Grid Style="{StaticResource BlurredBackgroundGridStyle}">
+                <Rectangle Style="{StaticResource OverlayRectangleStyle}" />
             </Grid>
+        </Grid>
 
-            <StackPanel Margin="0,5,0,0" Orientation="Horizontal">
-                <TextBlock
-                    Width="250"
-                    FontSize="20"
-                    Text="Мастер" />
-                <ComboBox Name="Cmb_Master" Width="250" />
-            </StackPanel>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="8*" />
+            </Grid.RowDefinitions>
+
+            <TextBlock
+                Grid.Row="0"
+                Width="250"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                FontSize="20"
+                Text="Оформить заявку"
+                Style="{StaticResource LabelTextBlockStyle}"
+                TextAlignment="Center" />
 
             <Button
-                x:Name="Btn_cozdat"
-                Margin="0,5,0,0"
-                Click="Btn_cozdat_Click"
-                Content="Оформить заявку" />
+                Name="Btn_back"
+                Width="100"
+                Margin="5"
+                HorizontalAlignment="Right"
+                Click="Btn_back_Click"
+                Content="Назад"
+                FontSize="12"
+                Style="{StaticResource LoginButtonStyle}"/>
+
+            <StackPanel
+                Grid.Row="1"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Orientation="Vertical">
+
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock
+                        Width="250"
+                        FontSize="20"
+                        Text="Шмотка"
+                        Style="{StaticResource LabelTextBlockStyle}"/>
+                    <TextBox
+                        Name="Txb_Tech"
+                        Width="250"
+                        IsReadOnly="True" />
+                </StackPanel>
 
 
 
+                <StackPanel Margin="0,5,0,0" Orientation="Horizontal">
+                    <TextBlock
+                        Width="250"
+                        FontSize="20"
+                        Text="проблемс"
+                        Style="{StaticResource LabelTextBlockStyle}"/>
+                    <TextBox
+                        Name="Txb_Problem"
+                        Width="250"
+                        Height="100"
+                        IsReadOnly="True"
+                        TextWrapping="Wrap" />
+                </StackPanel>
 
+                <StackPanel Margin="0,5,0,0" Orientation="Horizontal">
+                    <TextBlock
+                        Width="250"
+                        FontSize="20"
+                        Text="Клиент" 
+                        Style="{StaticResource LabelTextBlockStyle}"/>
+                    <TextBox
+                        Name="Txb_Client"
+                        Width="250"
+                        IsReadOnly="True" />
+                </StackPanel>
 
-        </StackPanel>
+                <Grid
+                    Height="1"
+                    Margin="0,5,0,5"
+                    HorizontalAlignment="Center">
+                    <Line
+                        Stroke="Black"
+                        StrokeThickness="20"
+                        X1="0"
+                        X2="500"
+                        Y1="10"
+                        Y2="10" />
+                </Grid>
+
+                <StackPanel Margin="0,5,0,0" Orientation="Horizontal">
+                    <TextBlock
+                        Width="250"
+                        FontSize="20"
+                        Text="Мастер"
+                        Style="{StaticResource LabelTextBlockStyle}"/>
+                    
+                    <ComboBox Name="Cmb_Master" Width="250" />
+                </StackPanel>
+
+                <Button
+                    x:Name="Btn_cozdat"
+                    Margin="0,5,0,0"
+                    Click="Btn_cozdat_Click"
+                    Content="Оформить заявку"
+                    Style="{StaticResource LoginButtonStyle}"/>
+
+            </StackPanel>
+        </Grid>
+
     </Grid>
 </Page>

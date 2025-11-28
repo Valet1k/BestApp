@@ -51,6 +51,10 @@ namespace BestWPF.Pages
                 {
                     FrameApp.FrameApp.frmObj.Navigate(new Pages.Manager.ManagerViewPage(user));
                 }
+                else if (user.UserTypeId == 2)
+                {
+                    FrameApp.FrameApp.frmObj.Navigate(new Pages.Master.MasterView(user));
+                }
                 else
                 {
                     MessageBox.Show("Много чё хочешь иди НАХ УУУЙ");
